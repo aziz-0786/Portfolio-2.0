@@ -485,3 +485,13 @@ section{ position:relative; padding:96px 24px; max-width:var(--container); margi
    ============================================================ */
 [data-reveal]{ opacity:1; }
 .no-js [data-reveal]{ opacity:1; transform:none; }
+
+/* Projects footnote (added with portfolio content refresh) */
+.projects-more {
+  margin: 28px auto 0;
+  max-width: 720px;
+  text-align: center;
+  color: var(--muted, #9aa3b2);
+  font-size: 15px;
+  line-height: 1.6;
+}
